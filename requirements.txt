@@ -1,0 +1,5 @@
+streamlit>=1.42
+pytesseract>=0.3.13
+opencv-python>=4.10
+numpy>=1.24
+Pillow>=10.0
